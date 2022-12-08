@@ -15,7 +15,7 @@ To Test the app on your local you can run the following:
 ```bash
 yarn app:build:nightly 
 ```
-make sure you are running the nightly build so that it will not override some stuff on your believer's sword on your computer. It was named nightly because naming the same name as the official app on your computer will override some data.
+make sure you are running the nightly build so that it will not override some stuff on your official believer's sword on your computer. It was named nightly because naming the same name as the official app on your computer will override some data.
 
 
 After making a change make you can create a Pull Request(PR) to review the changes you made.
